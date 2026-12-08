@@ -1,11 +1,7 @@
 {
     "fund": "Achmea wereldwijd aandelen fonds A",
-    "lastUpdated": "2026-12-07 23:43",
+    "lastUpdated": "2026-12-08 21:51",
     "rates": [
-        {
-            "Date": "2021-12-07",
-            "CloseQuote": "42.63"
-        },
         {
             "Date": "2021-12-08",
             "CloseQuote": "43.49"
@@ -5121,6 +5117,10 @@
         {
             "Date": "2026-12-07",
             "CloseQuote": "64.54"
+        },
+        {
+            "Date": "2026-12-08",
+            "CloseQuote": "64.11"
         }
     ]
 }
