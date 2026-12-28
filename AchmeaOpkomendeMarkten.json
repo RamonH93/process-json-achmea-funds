@@ -1,6 +1,6 @@
 {
     "fund": "Achmea opkomende markten aandelen fonds A",
-    "lastUpdated": "2026-12-25 17:09",
+    "lastUpdated": "2026-12-28 20:42",
     "rates": [
         {
             "Date": "2023-05-31",
@@ -3653,6 +3653,10 @@
         {
             "Date": "2026-12-24",
             "CloseQuote": "40.66"
+        },
+        {
+            "Date": "2026-12-28",
+            "CloseQuote": "40.91"
         }
     ]
 }
